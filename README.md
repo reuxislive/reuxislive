@@ -1,95 +1,128 @@
-<!-- ============================= -->
-<!-- DURGESH | BURGUNDY PREMIUM -->
-<!-- ============================= -->
+03 - COPY-READY MASTER PROMPT
 
-<div align="center">
+MASTER PROMPT — DURGESH KUMAR | PREMIUM GITHUB PROFILE README
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:10070C,35:451126,70:701A3D,100:190B12&text=Durgesh%20Kumar&fontColor=F8E5EB&fontSize=48&fontAlignY=38&desc=Student%20%7C%20Aspiring%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
+Act as a premium digital identity designer, SVG motion artist, and senior developer-experience engineer.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C7799B&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+%7C+Building+%7C+Growing;Exploring+the+World+of+Technology" alt="Typing SVG" />
+Upgrade my EXISTING GitHub Profile README repository into a distinctive, animated, burgundy-themed professional developer profile.
 
-</div>
+IDENTITY
 
----
+Name: Durgesh Kumar
+GitHub Username: reuxislive
+Positioning: Web Developer | Student & Aspiring Developer | Technology Enthusiast
+Company: Infosys
+Professional Role: Web Developer at Infosys
+Location: India
 
-## 👋 About Me
+Education and professional achievements must be verified against my supplied resume and existing project files.
 
-Hi, I'm **Durgesh Kumar**, a Student & Aspiring Developer from India.
+Do not invent educational qualifications, awards, certifications, skills, work achievements, dates, statistics, or project results.
 
-I'm passionate about technology, programming, and exploring new digital possibilities.
+FIRST: INSPECT
 
-- 🎓 Student interested in Computer Applications and Data Science.
-- 💻 Exploring programming and software development.
-- 🌱 Continuously learning new technologies.
-- 🚀 Interested in building useful digital projects.
-- 🤝 Open to learning and collaborating with developers.
+1. Inspect my current GitHub repository and README.md.
+2. Inspect available assets and supplied resume.
+3. Preserve accurate existing information and useful links.
+4. Do not create a duplicate repository.
+5. Do not display my personal phone number anywhere.
+6. Do not invent professional achievements or technical expertise.
 
----
+ART DIRECTION
 
-## 🛠️ Skills & Technologies
+Create a premium burgundy visual identity:
 
-### 💻 Computer Skills
+Midnight: #10070C
+Dark Wine: #190B12
+Burgundy: #451126
+Wine Accent: #701A3D
+Rose: #C7799B
+Pale Rose: #E5B5C7
+Ivory: #F8F0F3
 
-![Computer](https://img.shields.io/badge/Computer-Knowledge-451126?style=for-the-badge)
-![MS Excel](https://img.shields.io/badge/MS-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![MS Word](https://img.shields.io/badge/MS-Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
+The result should feel cinematic, editorial, elegant, and technically sophisticated.
 
-### 🌐 Development & Learning
+Avoid generic templates and cluttered badge walls.
 
-![Git](https://img.shields.io/badge/Git-Learning-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Exploring-181717?style=for-the-badge&logo=github&logoColor=white)
-![Programming](https://img.shields.io/badge/Programming-Fundamentals-701A3D?style=for-the-badge)
+CUSTOM ANIMATED SVG HERO
 
----
+Create a lightweight SVG hero file:
 
-## 📊 GitHub Statistics
+assets/durgesh-hero.svg
 
-<div align="center">
+Include:
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=reuxislive&show_icons=true&hide_border=true&bg_color=190B12&title_color=C7799B&icon_color=E5B5C7&text_color=F8E5EB" />
+- My name: Durgesh Kumar
+- Professional role: Web Developer
+- Company: Infosys
+- Student & Aspiring Developer identity
+- Subtle moving gradients
+- Animated SVG path
+- Fine technical grid
+- Restrained orbital geometry
+- Glowing underline
+- Premium burgundy visual styling
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=reuxislive&layout=compact&hide_border=true&bg_color=190B12&title_color=C7799B&text_color=F8E5EB" />
+Use SVG gradients, paths, masks, and SMIL animation where supported.
 
-</div>
+Provide a polished static fallback if animation is disabled or unsupported.
 
----
+README SECTIONS
 
-## 🔥 Contribution Activity
+1. Animated hero banner.
+2. Professional introduction.
+3. About Me.
+4. Infosys and Web Developer professional identity.
+5. Verified education and certifications.
+6. Selected real projects with working repository or demo links.
+7. Skills grouped by category using verified technologies only.
+8. GitHub contribution heatmap.
+9. GitHub statistics only if a reliable service is available.
+10. Verified coding and professional profile links.
+11. Minimal animated SVG footer.
 
-<div align="center">
+HEATMAP AND STATISTICS
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=reuxislive&bg_color=190B12&color=E5B5C7&line=701A3D&point=C7799B&area=true&hide_border=true" width="100%" />
+Prefer genuine GitHub contribution data and reliable services.
 
-</div>
+If live data is not practical, clearly label an illustration as decorative or demo data.
 
----
+Never fabricate contribution counts, language percentages, rankings, streaks, or activity.
 
-## 🎯 Current Goals
+Never expose API tokens or secrets in public assets.
 
-- Learn programming step by step.
-- Improve problem-solving skills.
-- Build my first real-world projects.
-- Explore AI and modern technologies.
-- Become a skilled developer.
+TECHNICAL COMPATIBILITY
 
----
+GitHub sanitizes README HTML and does not execute arbitrary JavaScript or custom page CSS.
 
-## 🤝 Connect With Me
+Use GitHub-compatible Markdown, HTML, SVG, and image embeds.
 
-<div align="center">
+Do not rely on scripts, event handlers, custom CSS files, or iframes.
 
-<a href="https://github.com/reuxislive">
-<img src="https://img.shields.io/badge/GitHub-reuxislive-451126?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+Use relative asset paths where appropriate.
 
-</div>
+Keep the README readable on mobile devices and when animations are disabled.
 
----
+QUALITY CONTROL
 
-<div align="center">
+- Create the actual SVG assets.
+- Edit the real README.md.
+- Validate SVG syntax and all relative paths.
+- Check every link and image.
+- Check all personal claims against supplied materials.
+- Ensure the design is responsive and professional.
+- Avoid broken images and unsupported animations.
 
-### ✨ "Learning Today, Building Tomorrow."
+FINAL RESULT
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:190B12,50:451126,100:10070C&height=100&section=footer" width="100%" />
+Deliver a complete, polished, premium GitHub profile for:
 
-</div>
+DURGESH KUMAR
+GitHub: reuxislive
+Company: Infosys
+Role: Web Developer
+Identity: Student & Aspiring Developer
+
+Use a consistent Burgundy Premium visual identity throughout the project.
+
+Do not merely explain the changes. Implement the actual files in my existing repository and provide a summary of completed work.
