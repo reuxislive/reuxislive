@@ -1,0 +1,31 @@
+devtask-pro/
+│
+├── public/
+│   └── favicon.svg
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Sidebar.tsx
+│   │   ├── TaskCard.tsx
+│   │   └── TaskForm.tsx
+│   │
+│   ├── hooks/
+│   │   └── useTasks.ts
+│   │
+│   ├── types/
+│   │   └── task.ts
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── tests/
+│   └── task.test.ts
+│
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── README.md
+└── .gitignore
